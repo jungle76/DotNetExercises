@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="DataTypes/DataTypes.csproj" Id="6bcba624-3a39-4cb5-882e-bc0cf2d4a4ba" />
   <Project Path="EcGr1_Form/EcGr1_Form.csproj" Id="cf2aa5c6-412c-421a-a082-f1f3be9362ee" />
   <Project Path="Intro/Intro.csproj" />
   <Project Path="LanguageFundamentls/LanguageFundamentls.csproj" Id="dcf5e6e5-bafb-4787-a01b-ee0deae14a0c" />
