@@ -1,6 +1,13 @@
 <Solution>
+  <Project Path="CalculateAge/CalculateAge.csproj" Id="608452d8-0952-43a8-bd13-e8d01c58a39b" />
+  <Project Path="Car_inventory/Car_inventory.csproj" Id="0d73a577-67ab-4953-9945-605fe4b5540a" />
+  <Project Path="ControlFlow.Test/ControlFlow.Test.csproj" Id="45e8e0dd-f3d7-40c6-9965-375aa98f06f1" />
+  <Project Path="ControlFlow/ControlFlow.csproj" Id="516a75ea-897d-452b-a86a-82896986731b" />
   <Project Path="DataTypes/DataTypes.csproj" Id="6bcba624-3a39-4cb5-882e-bc0cf2d4a4ba" />
+  <Project Path="DaysUntilNewYear/DaysUntilNewYear.csproj" Id="28086013-f2b1-40ec-8099-6ceccf1c04df" />
   <Project Path="EcGr1_Form/EcGr1_Form.csproj" Id="cf2aa5c6-412c-421a-a082-f1f3be9362ee" />
+  <Project Path="ErrorAndExceptions/ErrorAndExceptions.csproj" Id="abd73f5b-c02a-4a63-bca4-c56c50036faf" />
   <Project Path="Intro/Intro.csproj" />
   <Project Path="LanguageFundamentls/LanguageFundamentls.csproj" Id="dcf5e6e5-bafb-4787-a01b-ee0deae14a0c" />
+  <Project Path="StringAndRegex/StringAndRegex.csproj" />
 </Solution>
